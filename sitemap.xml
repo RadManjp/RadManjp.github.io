@@ -141,6 +141,11 @@
     <priority>0.9</priority>
   </url>
   <url>
+    <loc>https://radmanjp.github.io/lesson27.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
     <loc>https://radmanjp.github.io/en/</loc>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
@@ -233,6 +238,16 @@
   <url>
     <loc>https://radmanjp.github.io/en/lesson18.html</loc>
     <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://radmanjp.github.io/en/lesson19.html</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://radmanjp.github.io/en/lesson20.html</loc>
+    <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
 </urlset>
