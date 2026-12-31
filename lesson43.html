@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CAD-RADS 2.0 ― 「軽度狭窄」で終わらせない（狭窄度＋プラーク量P＋修飾子）｜画像診断テキスト 第43講</title>
+<meta name="description" content="冠動脈CTAの標準化レポートCAD-RADS 2.0。最大40%の軽度狭窄でも、プラークが3枝に広がり高リスク徴候を伴えば話は別。狭窄度0–5、プラーク量P1–P4（Agatston・SIS・視覚評価）、修飾子N/I/HRP/S/G/Eの3点セットで読む型を、カテゴリー表と修飾子の実例図で専門書レベルに解説。心臓CT・IVR・骨軟部・臓器別MRI編1本目。">
+<meta property="og:title" content="CAD-RADS 2.0 ― 「軽度狭窄」で終わらせない｜画像診断テキスト 第43講">
+<meta property="og:description" content="狭窄度＋プラーク量P＋修飾子。「CAD-RADS 2/P3/HRP」と1行で狭窄・広がり・性状を伝える型。">
+<meta property="og:type" content="article">
+<meta property="og:image" content="https://radmanjp.github.io/images/lesson43-cad-rads-categories.jpg">
+<meta name="google-site-verification" content="UP5Qw252bgtyQuq6nrI-8rjufieM7SUkHNL7-If07Mk">
+<link rel="stylesheet" href="style.css?v=4">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Article","headline":"CAD-RADS 2.0 ― 「軽度狭窄」で終わらせない（狭窄度＋プラーク量P＋修飾子）","author":{"@type":"Organization","name":"RadMan｜画像診断テキスト"},"inLanguage":"ja"}
+</script>
+<link rel="canonical" href="https://radmanjp.github.io/lesson43.html">
+</head>
+<body>
+<header class="site"><div class="inner">
+  <img src="images/icon.png" alt="RadMan アイコン">
+  <div class="brand">RadMan｜画像診断テキスト<small>診療放射線技師のための連載教科書</small></div>
+</div></header>
+<main>
+  <div class="series">第43講 ― 心臓CT・冠動脈CTA（心臓CT・IVR・骨軟部・臓器別MRI編1本目）</div>
+  <h1>CAD-RADS 2.0<br>「軽度狭窄」で終わらせない ― 狭窄度＋プラーク量P＋修飾子</h1>
+  <div class="meta">画像診断テキスト 第43講 ／ 対象：診療放射線技師・画像診断に関わる医療従事者</div>
+  <div class="casebox">
+    <div class="label">症例</div>
+    <p style="margin:6px 0">58歳女性、主訴は<span class="chief">労作時胸部圧迫感</span>。冠動脈CTAで最大狭窄は左前下行枝（LAD）の40%で、「軽度狭窄」と言われかけた。ただし3枝に中等量のプラークが広がり、LADプラークには陽性リモデリングと低吸収成分があった。</p>
+    <p style="margin:6px 0;font-size:14px;color:#777">※本稿の症例は架空です。画像は出典明記のCC BY論文の図版を使用しています。図版症例（Celeng &amp; Takxの各図の症例）は本稿症例のものではありません。カード・リールのクロップ、オレンジ枠・楕円注釈は本連載による改変です。</p>
+  </div>
+  <p>昨夕の第42講で小児疾患編を終え、今朝から心臓CT・IVR・骨軟部・臓器別MRI編に入る。結論を先に述べる。本稿症例の答えは「軽度狭窄」ではなく、<strong class="hl">CAD-RADS 2/P3/HRP</strong>である。最大狭窄40%はカテゴリー2（25–49%）だが、3枝に中等量のプラークが広がればプラーク量はP3、陽性リモデリングと低吸収成分という高リスク徴候が2つ揃えば修飾子HRPが付く。狭窄度だけでは「一番細い場所」しか伝わらない。2.0の型は、狭窄・広がり・性状を1行で伝えることにある。</p>
+  <div class="toc"><div class="label">この記事の内容</div>
+  <ol>
+    <li><a href="#s1">症例提示 ― 最大40%でも安心できない理由</a></li>
+    <li><a href="#s2">定義 ― CAD-RADS 2.0の3点セット</a></li>
+    <li><a href="#s3">狭窄度カテゴリー表 ― 0から5まで</a></li>
+    <li><a href="#s4">プラーク量P ― 判定法3種と対応表</a></li>
+    <li><a href="#s5">修飾子6つの読み方 ― Nの置き場所、Iの対象狭窄</a></li>
+    <li><a href="#s6">ピットフォール ― 1.5mm以下、blooming、Pの施設差</a></li>
+    <li><a href="#s7">予後との接続 ― カテゴリー＋Pで層別化</a></li>
+    <li><a href="#s8">まとめと型 ― 次回予告</a></li>
+  </ol></div>
+
+  <h2 id="s1">1. 症例提示 ― 最大40%でも安心できない理由</h2>
+  <p>本稿症例の手がかりは3つある。最大狭窄が40%であること、プラークが3枝に中等量広がっていること、そしてLADプラークに陽性リモデリングと低吸収成分があることである。1つ目だけを見れば「軽度狭窄」で終わる。しかし2つ目は病変の広がり、3つ目はプラークの性状を語っており、将来のイベントの土台はこの2つで大きく変わる。</p>
+  <p>CAD-RADS 2.0は、この3つをそれぞれ<strong class="hl">狭窄度（0–5）＋プラーク量（P1–P4）＋修飾子</strong>として1行に書き込む標準化レポート法である。本講ではこの3点セットの付け方を、定義・数値・落とし穴まで一貫して読む。</p>
+
+  <h2 id="s2">2. 定義 ― CAD-RADS 2.0の3点セット</h2>
+  <p><strong class="hl">CAD-RADS（Coronary Artery Disease—Reporting and Data System）</strong>は冠動脈CTAの標準化レポート法であり、依頼医とのコミュニケーションと治療方針の決定を改善するために作られた。2016年に初版、2022年に2.0が公表され、2.0ではプラーク量、虚血（ischaemia）の評価、例外（exceptions）が加わった（Celeng &amp; Takx 2024）。なお本稿の定義・数値は、CAD-RADS原典コンセンサス（Cury et al. 2022、SCCT/ACC/ACR/NASCI）そのものではなく、二次解説であるCeleng &amp; Takx 2024の本文・Table 1・図版で裏取りしたものである。</p>
+  <p>主カテゴリーは<strong class="hl">径1.5mm超の血管</strong>の狭窄度で決まる。冠動脈セグメントはSCCTのセグメンテーション図に基づく。狭窄がなくてもプラークによる陽性リモデリングがあればCAD-RADS 1に分類される点は、見落としやすい定義である。</p>
+  <p>プラークの性状は石灰化・部分石灰化・非石灰化の3型に分類される（「soft plaque」という用語は避ける）。そして2.0で加わったプラーク量Pと6つの修飾子が、狭窄度の後ろに続く。表記は「CAD-RADS 2/P2」のように、狭窄度、プラーク量、修飾子の順である。</p>
+
+  <h2 id="s3">3. 狭窄度カテゴリー表 ― 0から5まで</h2>
+  <p>カテゴリーは最大狭窄度で決まる。0はプラーク・狭窄なし、1は1–24%、2は25–49%、3は50–69%、4は70–99%で、1〜2枝なら4A、左主幹部≥50%または3枝≥70%なら4B、5は完全閉塞である。下の原著Fig.2は、カテゴリー別のCCTA実例が表形式で並んだ、そのまま暗記カードになる図である。</p>
+  <figure>
+    <img src="images/lesson43-cad-rads-categories.jpg" alt="CAD-RADSカテゴリー表。0から5までの各行に狭窄度と冠動脈CTA実例が並び、矢印が病変を示している">
+    <figcaption>Fig.1 CAD-RADSカテゴリー別の狭窄度とCCTA実例（原著Fig.2）。0: 0%プラーク・狭窄なし／1: 1–24%／2: 25–49%／3: 50–69%／4A: 1〜2枝70–99%、4B: 左主幹部≥50%または3枝≥70%／5: 100%完全閉塞。白矢印が各カテゴリーの病変を示す。本稿症例の40%は2行目（CAD-RADS 2）に相当するが、図版症例は本稿症例ではない。<br><span class="attr">Celeng &amp; Takx. Neth Heart J. 2024 (PMC11502610, Fig.2) CC BY 4.0</span></figcaption>
+  </figure>
+  <div class="tablewrap"><table>
+    <tr><th>カテゴリー</th><th>狭窄度</th><th>読み方</th></tr>
+    <tr><td data-label="カテゴリー">CAD-RADS 0</td><td data-label="狭窄度">0%</td><td data-label="読み方">プラーク・狭窄なし。P0は不要</td></tr>
+    <tr><td data-label="カテゴリー">CAD-RADS 1</td><td data-label="狭窄度">1–24%</td><td data-label="読み方">最小狭窄、または狭窄のないプラーク（陽性リモデリング含む）</td></tr>
+    <tr><td data-label="カテゴリー">CAD-RADS 2</td><td data-label="狭窄度">25–49%</td><td data-label="読み方">軽度狭窄。本稿症例はここ</td></tr>
+    <tr><td data-label="カテゴリー">CAD-RADS 3</td><td data-label="狭窄度">50–69%</td><td data-label="読み方">中等度狭窄</td></tr>
+    <tr><td data-label="カテゴリー">CAD-RADS 4A</td><td data-label="狭窄度">70–99%（1〜2枝）</td><td data-label="読み方">高度狭窄</td></tr>
+    <tr><td data-label="カテゴリー">CAD-RADS 4B</td><td data-label="狭窄度">左主幹部≥50%、または3枝≥70%</td><td data-label="読み方">高度狭窄（左主幹部・3枝病変）</td></tr>
+    <tr><td data-label="カテゴリー">CAD-RADS 5</td><td data-label="狭窄度">100%</td><td data-label="読み方">完全閉塞</td></tr>
+  </table></div>
+
+  <h2 id="s4">4. プラーク量P ― 判定法3種と対応表</h2>
+  <p>プラーク量PはP1（軽度）からP4（高度）までであり、判定法は3種ある。カルシウムスコア（Agatston）、segment involvement score（SIS、プラークのあるセグメント数）、視覚評価である。どの方法を優先するかは施設で決める。重要なのは、<strong class="hl">カルシウムスコア単独でプラーク量を決めない</strong>ことである。非石灰化プラークも含めた総量で見る必要があり、カルシウムスコアは総プラーク量の中に組み込む位置づけである（Celeng &amp; Takx 2024）。CAD-RADS 0はプラーク・狭窄なしを意味するため、P0は不要である。</p>
+  <div class="tablewrap"><table>
+    <tr><th>プラーク量</th><th>量</th><th>SIS</th><th>Agatstonスコア</th><th>視覚評価</th></tr>
+    <tr><td data-label="プラーク量">P1</td><td data-label="量">軽度</td><td data-label="SIS">≤2</td><td data-label="Agatston">1–100</td><td data-label="視覚評価">1–2枝に軽度のプラーク</td></tr>
+    <tr><td data-label="プラーク量">P2</td><td data-label="量">中等度</td><td data-label="SIS">3–4</td><td data-label="Agatston">101–300</td><td data-label="視覚評価">1–2枝に中等度、または3枝に軽度</td></tr>
+    <tr><td data-label="プラーク量">P3</td><td data-label="量">高度</td><td data-label="SIS">5–7</td><td data-label="Agatston">301–999</td><td data-label="視覚評価">3枝に中等度、または1枝に高度</td></tr>
+    <tr><td data-label="プラーク量">P4</td><td data-label="量">広範</td><td data-label="SIS">≥8</td><td data-label="Agatston">&gt;1000</td><td data-label="視覚評価">複数枝に高度のプラーク</td></tr>
+  </table></div>
+  <p>本稿症例は3枝に中等量のプラークが広がっているため、視覚評価ではP3に相当する。だから「2/P3」となる。判定法によってPが複数あり得る場合は、最も高いPを採用することが推奨されている。</p>
+
+  <h2 id="s5">5. 修飾子6つの読み方 ― Nの置き場所、Iの対象狭窄</h2>
+  <p>修飾子は6つあり、プラーク量の後ろに付ける。N（non-diagnostic、評価不能）、I（ischaemia、虚血）、HRP（high-risk plaque、高リスクプラーク）、S（stent）、G（graft）、E（exceptions、例外）である。</p>
+  <figure>
+    <img src="images/lesson43-cad-rads-modifiers.jpg" alt="CAD-RADS修飾子の実例。Non-diagnostic、HRP、Ischaemia、Stent、Graft、Exceptionの6列が並んでいる">
+    <figcaption>Fig.2 CAD-RADS修飾子の実例（原著Fig.3）。左からNon-diagnostic／HRP（a 低吸収プラーク、b 陽性リモデリング＋napkin-ring sign、c プラーク組成の半自動解析、d spotty calcification &lt;3mm）／Ischaemia（e CT灌流の灌流欠損、f FFR-CT）／Stent／Graft（大動脈-LAD静脈グラフト）／Exception（LAD拡張症）。<br><span class="attr">Celeng &amp; Takx. Neth Heart J. 2024 (PMC11502610, Fig.3) CC BY 4.0</span></figcaption>
+  </figure>
+  <p><strong class="hl">N（評価不能）</strong>は、径1.5mm超の全セグメントが診断可能でない場合に付ける。モーションアーチファクト、石灰化のblooming、造影不良が典型である。置き場所に規則があり、診断可能な他のセグメントが最小〜軽度狭窄なら「CAD-RADS N/P1」のようにNがプラーク量の前に来る。診断可能なセグメントに50%超の狭窄があれば「CAD-RADS 3/P1/N」のように、カテゴリーとPの後ろにNが付く。</p>
+  <p><strong class="hl">I（虚血）</strong>はFFR-CTとストレスCT灌流による機能評価であり、<strong class="hl">40–90%狭窄</strong>の病変で検討される。陽性ならI+、陰性または陳旧性心筋梗塞ならI−、判定不能・不一致ならI+/−と表記する。</p>
+  <p><strong class="hl">HRP（高リスクプラーク）</strong>は4徴候のうち2つ以上がある場合に付ける。低吸収プラーク（&lt;30 HU）、陽性リモデリング（プラーク部の血管外径÷近位・遠位平均外径 &gt;1.1）、spotty calcification（&lt;130 HUかつ&lt;3mm）、napkin-ring signである。本稿症例は陽性リモデリングと低吸収成分の2徴候があるためHRPが付く。4徴候の読み方は今夕の第44講で1つずつ扱う。</p>
+  <p><strong class="hl">S（ステント）・G（グラフト）</strong>は存在すれば付ける。例えば近位LADの高度なステント内再狭窄はCAD-RADS 4A/Sである。バイパスされた自家冠動脈は採点せず、プラーク量は自家冠動脈とグラフトの合計で評価する。<strong class="hl">E（例外）</strong>は動脈硬化以外の異常、すなわち冠動脈起始異常、解離、（仮性）瘤、血管炎、瘻、外圧迫、動静脈奇形などに付ける。</p>
+
+  <h2 id="s6">6. ピットフォール ― 1.5mm以下、blooming、Pの施設差</h2>
+  <p>第一に、<strong class="hl">最大狭窄だけ報告してPと修飾子を落とさない</strong>。「軽度狭窄」とだけ書くと「軽症」と読まれてしまう。本稿症例のように、広がりと性状こそが伝えるべき情報である場合がある。</p>
+  <p>第二に、<strong class="hl">径1.5mm以下の枝の狭窄でカテゴリーを決めない</strong>。対象は1.5mm超の血管である。逆に、狭窄がなくても陽性リモデリングがあればCAD-RADS 1である点も定義として固定する。</p>
+  <p>第三に、石灰化のbloomingやモーションで評価不能なセグメントを、無理に「狭窄なし」に倒さない。評価不能はNで明示し、置き場所の規則（N/P1か3/P1/Nか）まで守る。</p>
+  <p>第四に、Pの判定法は施設で異なるため、同じ患者でPが複数あり得る。その場合は最も高いPを採用する。またカルシウムスコア単独でPを決めると非石灰化プラークを見落とすため、総量で見る。</p>
+  <p>第五に、HRP判定の再現性は中等度（κ=0.40）と報告されており、予後予測能にも議論がある。修飾子として認識して報告に含めることが2.0の立場だが、徴候を1つずつ言語化し、過信しない読み方が求められる。またCAD-RADSは近位病変と遠位病変を区別しない点も限界として指摘されている（近位プラークの方がイベント率が高い）。</p>
+
+  <h2 id="s7">7. 予後との接続 ― カテゴリー＋Pで層別化</h2>
+  <p>CAD-RADSは見た目の分類ではなく、予後と接続している。PROMISE試験のサブスタディでは、カテゴリーが上がるほどイベント（全死亡、不安定狭心症入院、心筋梗塞）が明確に増え、未調整ハザード比はCAD-RADS 1の2.66から4B・5の30.80まで上昇した。SCOT-HEART試験の後ろ向き解析でも、カテゴリー上昇と致死的・非致死的心筋梗塞の増加が示され、4Bのハザード比は19.14であった。注目すべきは、CAD-RADS 3のイベント率が高度狭窄・閉塞と非常に近かったことであり、これはCAD-RADS 3に広範なプラーク量を伴う症例が含まれていたこと、心筋梗塞の多くが非閉塞性病変のセグメントから起きることと結びつけて論じられている（Celeng &amp; Takx 2024）。</p>
+  <p>だからこそ2.0でプラーク量Pが加わった。カテゴリーにPを加えることで層別化はさらに改善し、「軽度狭窄でもプラーク量が多い」患者を拾い上げられる。HRPについても、急性胸痛患者の研究ではHRPの存在がカテゴリーとは独立にイベントと関連したとされる一方、SCOT-HEART解析では関連が見られなかったという相反する結果があり、徴候の認識と報告は推奨されつつも解釈には幅がある。</p>
+  <p>実務への接続は明快である。レポートの1行が、依頼医の次の判断（経過観察か、機能評価か、侵襲的冠動脈造影か、予防的治療の強化か）を左右する。狭窄度・P・修飾子の3点が揃って初めて、その判断材料が渡る。</p>
+
+  <h2 id="s8">8. まとめと型 ― 次回予告</h2>
+  <div class="summary"><span class="label">この講の型 ― 狭窄度・P・修飾子</span>
+  <ol>
+    <li>径1.5mm超の全セグメントで最大狭窄度を決め、カテゴリー0–5を付ける（狭窄なし陽性リモデリングは1）。</li>
+    <li>プラーク量P1–P4を付ける（Agatston・SIS・視覚評価のいずれか、迷えば高い方。カルシウムスコア単独で決めず非石灰化プラーク含めた総量で見る）。</li>
+    <li>修飾子N/I/HRP/S/G/Eを点検する。HRPは4徴候中2つ以上、Iは40–90%狭窄で検討、Nの置き場所（N/P1か3/P1/Nか）まで守る。</li>
+    <li>「CAD-RADS 2/P3/HRP」の形で、狭窄・広がり・性状を1行で伝える。</li>
+  </ol></div>
+  <p>保存して、次の冠動脈CTAで「狭窄度・P・修飾子」の3点が揃っているか確認してみてください。</p>
+  <p>次回は今夕の第44講、高リスクプラーク4徴候です。HRP修飾子の中身を1つずつ読みます。</p>
+  <h3>出典</h3>
+  <p style="font-size:15px">Celeng C, Takx RAP. Moving towards a uniform diagnosis of coronary artery disease on coronary CTA: Coronary Artery Disease—Reporting and Data System 2.0. Netherlands Heart Journal. 2024;32(11):378–385（PMCID: PMC11502610, Fig.2・Fig.3, Creative Commons Attribution License CC BY 4.0）</p>
+  <div class="tablewrap"><table>
+    <tr><th>事実</th><th>出典</th></tr>
+    <tr><td data-label="事実">CAD-RADSは冠動脈CTAの標準化レポート法で、依頼医とのコミュニケーションと治療方針決定の改善が目的。2016年初版、2022年に2.0でプラーク量・虚血・例外が追加</td><td data-label="出典">Celeng &amp; Takx 2024（PMC11502610）Abstract／Introduction</td></tr>
+    <tr><td data-label="事実">主カテゴリーは径1.5mm超血管の狭窄度、狭窄なし陽性リモデリングはCAD-RADS 1</td><td data-label="出典">同 CAD-RADS 2.0節</td></tr>
+    <tr><td data-label="事実">カテゴリー別狭窄度（0: 0%／1: 1–24%／2: 25–49%／3: 50–69%／4A: 1〜2枝70–99%、4B: 左主幹部≥50%または3枝≥70%／5: 完全閉塞）</td><td data-label="出典">同 Fig.2</td></tr>
+    <tr><td data-label="事実">プラーク量P1–P4とAgatston（1–100／101–300／301–999／&gt;1000）・SIS（≤2／3–4／5–7／≥8）・視覚評価の対応、表記は狭窄度の後ろ（例 2/P2）、CAD-RADS 0にP0不要</td><td data-label="出典">同 Table 1・本文</td></tr>
+    <tr><td data-label="事実">カルシウムスコア単独でプラーク量を決めず、非石灰化プラーク含めた総量で見る。判定法の優先は施設で決める</td><td data-label="出典">同 CAD-RADS 2.0節</td></tr>
+    <tr><td data-label="事実">修飾子はN/I/HRP/S/G/Eの6つ、プラーク量の後ろに付ける</td><td data-label="出典">同 CAD-RADS modifiers節・Fig.3</td></tr>
+    <tr><td data-label="事実">Nの置き場所（他が軽度ならN/P1、診断可能部に50%超の狭窄があれば3/P1/N）。評価不能の例はモーション、石灰化blooming、造影不良</td><td data-label="出典">同 Modifier non-diagnostic節</td></tr>
+    <tr><td data-label="事実">IはFFR-CT・ストレスCT灌流、40–90%狭窄で検討、I+/I−/I+/−の表記</td><td data-label="出典">同 Modifier ischaemia節</td></tr>
+    <tr><td data-label="事実">HRP 4徴候（低吸収&lt;30 HU、陽性リモデリング比&gt;1.1、spotty calcification&lt;130 HUかつ&lt;3mm、napkin-ring sign）、2つ以上でHRP修飾子</td><td data-label="出典">同 Modifier high-risk plaque節・Fig.3</td></tr>
+    <tr><td data-label="事実">S/Gの付け方（例 4A/S）、バイパスされた自家血管は採点しない、プラーク量は自家冠動脈＋グラフト合計</td><td data-label="出典">同 Modifier stent/graft節</td></tr>
+    <tr><td data-label="事実">Eは起始異常・解離・（仮性）瘤・血管炎・瘻・外圧迫・動静脈奇形など</td><td data-label="出典">同 Modifier exceptions節</td></tr>
+    <tr><td data-label="事実">P判定法が複数あり得る場合は最も高いPを採用。近位／遠位を区別しない限界、HRP再現性κ=0.40</td><td data-label="出典">同 Strengths and limitations節</td></tr>
+    <tr><td data-label="事実">カテゴリー上昇で予後悪化（PROMISE未調整HR 2.66→30.80、SCOT-HEART 4B HR 19.14）、P追加で層別化改善、非閉塞性セグメントからの心筋梗塞が多い</td><td data-label="出典">同 Abstract／Prognostic value節</td></tr>
+    <tr><td data-label="事実">CAD-RADS原典（Cury et al. 2022）は使用せず、二次解説Celeng &amp; Takx 2024で代替</td><td data-label="出典">原稿方針・原典の権利表示</td></tr>
+    <tr><td data-label="事実">論文はCC BY 4.0（NC・NDなし）。courtesy／reproducedの第三者転載表示なし、Fig.2・Fig.3に第三者クレジット行なし</td><td data-label="出典">PMC11502610本文（2026-12-26再確認）</td></tr>
+    <tr><td data-label="事実">症例</td><td data-label="出典">架空（連載ルール。図版は論文症例であり架空症例の画像ではない）</td></tr>
+  </table></div>
+  <div class="disclaimer">本稿は医療従事者を対象とした教育目的の解説であり、個別の症例に対する診断・治療の助言を行うものではありません。実際の診療判断は、各施設のプロトコルと担当医の判断に基づいてください。</div>
+  <div class="nav"><a href="index.html">講義一覧へ</a></div>
+</main>
+<footer class="site">画像診断テキスト @RadManJP ― 診療放射線技師がプロフェッショナルになるための連載教科書</footer>
+</body>
+</html>
