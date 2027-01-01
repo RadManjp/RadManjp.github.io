@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>カルシウムスコア（Agatston）― スコア0でも狭窄はある｜画像診断テキスト 第45講</title>
+<meta name="description" content="カルシウムスコア（CACS）が測るのは石灰化の量であって内腔の細さではない。CACS 0でも非石灰化プラークで約70%狭窄（CAD-RADS 4）、CACS 622.7でも25–50%狭窄（CAD-RADS 2）という対比2症例から、Agatston法（130HU閾値）、分類0／1–100／101–400／>400、CONFIRM登録の3.5%・1.4%、陽性リモデリングとbloomingまで専門書レベルで解説。心臓CT編3本目。">
+<meta property="og:title" content="カルシウムスコア（Agatston）― スコア0でも狭窄はある｜画像診断テキスト 第45講">
+<meta property="og:description" content="「0＝安全」は読み違い。スコアと狭窄は独立した2軸である。">
+<meta property="og:type" content="article">
+<meta property="og:image" content="https://radmanjp.github.io/images/lesson45-cacs0-scoring.jpg">
+<meta name="google-site-verification" content="UP5Qw252bgtyQuq6nrI-8rjufieM7SUkHNL7-If07Mk">
+<link rel="stylesheet" href="style.css?v=4">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Article","headline":"カルシウムスコア（Agatston）― スコア0でも狭窄はある","author":{"@type":"Organization","name":"RadMan｜画像診断テキスト"},"inLanguage":"ja"}
+</script>
+<link rel="canonical" href="https://radmanjp.github.io/lesson45.html">
+</head>
+<body>
+<header class="site"><div class="inner">
+  <img src="images/icon.png" alt="RadMan アイコン">
+  <div class="brand">RadMan｜画像診断テキスト<small>診療放射線技師のための連載教科書</small></div>
+</div></header>
+<main>
+  <div class="series">第45講 ― 心臓CT・カルシウムスコア（心臓CT編3本目）</div>
+  <h1>カルシウムスコア（Agatston）<br>スコア0でも狭窄はある ― 「石灰化の量」と「内腔の細さ」は別物</h1>
+  <div class="meta">画像診断テキスト 第45講 ／ 対象：診療放射線技師・画像診断に関わる医療従事者</div>
+  <div class="casebox">
+    <div class="label">症例</div>
+    <p style="margin:6px 0">52歳女性、主訴は<span class="chief">労作時の胸の圧迫感</span>。健診のカルシウムスコアは0で「異常なし」と言われていた。ところが症状が続くため行われた冠動脈CTAでは、中部LADに非石灰化プラークによる高度狭窄があった。</p>
+    <p style="margin:6px 0;font-size:14px;color:#777">※本稿の症例は架空です。画像は出典明記のCC BY論文の図版を使用しています。図版症例（Gać et al. Fig.1：70歳女性、CACS 0／Fig.2：57歳男性、CACS 622.7）は本稿症例のものではありません。</p>
+  </div>
+  <p>昨夕の第44講（高リスクプラーク）に続いて今朝、心臓CT編3本目である。結論を先に述べる。<strong class="hl">カルシウムスコアが測っているのは「石灰化の量」であって「内腔の細さ」ではない</strong>。だからスコア0でも非石灰化プラークで高度狭窄があり得るし、逆にスコアが622.7と高くても狭窄は軽度であり得る。本稿はこの対比2症例を軸に、スコアの読み違いを型として固定する。</p>
+  <div class="toc"><div class="label">この記事の内容</div>
+  <ol>
+    <li><a href="#s1">症例提示 ― スコア0でも高度狭窄</a></li>
+    <li><a href="#s2">定義と分類 ― 0／1–100／101–400／&gt;400</a></li>
+    <li><a href="#s3">Agatston算出法 ― 130HU閾値と密度係数</a></li>
+    <li><a href="#s4">対比2症例 ― 0×CAD-RADS 4、622.7×CAD-RADS 2</a></li>
+    <li><a href="#s5">機序 ― 非石灰化プラークと陽性リモデリング</a></li>
+    <li><a href="#s6">数値の裏付け ― CONFIRM登録</a></li>
+    <li><a href="#s7">ピットフォール ― 骨の色付け、blooming、撮像条件</a></li>
+    <li><a href="#s8">まとめと型 ― 次回予告</a></li>
+  </ol></div>
+
+  <h2 id="s1">1. 症例提示 ― スコア0でも高度狭窄</h2>
+  <p>本稿症例の手がかりは、症状とスコアの不一致である。労作時の胸の圧迫感という症状がありながら、カルシウムスコアは0。ここで「異常なし」と閉じてしまうのが読み違いの入口である。スコア0が言っているのは「検出可能な石灰化がない」ことだけであり、非石灰化プラークの有無については何も言っていない。症状がある個人では、造影相（CCTA）で内腔とプラークそのものを見る必要がある。</p>
+  <figure>
+    <img src="images/lesson45-cacs0-scoring.jpg" alt="カルシウムスコアリング画面。単純相の軸位断と血管別スコア表が表示され、LM・LAD・CX・RCAいずれも0.0、Total 0.0。SettingsにScore Type Agatston equivalent、Threshold 130 HUと表示されている">
+    <figcaption>Fig.1 CACS 0のスコアリング画面（原著Fig.1A、70歳女性）。血管別スコアは全て0.0、Total 0.0。Settingsには「Score Type: Agatston equivalent, Threshold: 130 HU」と表示されている。上半分のピンク表示は骨・肋軟骨など閾値を超えた構造の色付けであり、冠動脈石灰化ではない点に注意。<br><span class="attr">Gać et al. Diagnostics. 2024 (PMC11394150, Fig.1A) CC BY 4.0</span></figcaption>
+  </figure>
+  <figure>
+    <img src="images/lesson45-cacs0-lad.jpg" alt="LADのcurved MPR。中部LADに非石灰化プラークによる狭窄が見える">
+    <figcaption>Fig.2 同症例のLAD curved MPR（原著Fig.1C）。中部LAD（第2対角枝レベル）に大きな非石灰化プラークがあり、狭窄は約70%、CAD-RADS 4。スコア0のまま高度狭窄が存在する実例である。<br><span class="attr">Gać et al. Diagnostics. 2024 (PMC11394150, Fig.1C) CC BY 4.0</span></figcaption>
+  </figure>
+
+  <h2 id="s2">2. 定義と分類 ― 0／1–100／101–400／&gt;400</h2>
+  <p><strong class="hl">カルシウムスコア（coronary artery calcium score: CACS）</strong>は、単純心臓CTで冠動脈石灰化を定量する指標である。被ばくは約1mSv程度とされる（原著）。最も一般的なリスク分類は、<strong class="hl">0（非常に低い）／1–100（低い）／101–400（中等度上昇）／&gt;400（上昇）</strong>である。ただし原著が明記するように、分類の境界は研究・ガイドラインで異なる。たとえばSCOT-HEARTでは0／1–99／100–399／≥400が使われた。境界の数字そのものを暗記するより、「0」と「&gt;400」が両端の意味を持つこと、そして分類は集団のリスクの話であることを押さえる。</p>
+  <p>重要な留保が原著にある。CACS 0は将来の冠動脈イベントのリスクが非常に低いことを意味するが、<strong class="hl">石灰化がないことはリスクがないことと同義ではない</strong>。この一文が本稿全体の要である。</p>
+
+  <h2 id="s3">3. Agatston算出法 ― 130HU閾値と密度係数</h2>
+  <p>標準的な算出法であるAgatston法では、<strong class="hl">130HU以上の石灰化を拾い、面積×密度係数（ピークHUで1〜4）の総和</strong>を取る（一般知見。原著本文に算出法の詳細はない。ただしFig.1・Fig.2のスコアリング画面には閾値130HUの表示があり、画面上で確認できる）。撮像は通常120kV・3mmスライス等の標準条件で行い、条件が変わると値も変わる（一般知見）。</p>
+  <p>算出法を理解すると読み違いの理由が見える。スコアに入るのは「130HUを超えた石灰化の面積と密度」だけである。脂質コアを主体とする非石灰化プラークは、どれだけ内腔を狭くしていてもスコアには一切入らない。逆に、壁の深部に埋まった石灰化は、内腔をほとんど狭くしていなくても面積と密度の分だけスコアを押し上げる。<strong class="hl">スコアは石灰化の量の物差しであり、内腔の物差しではない</strong>。</p>
+
+  <h2 id="s4">4. 対比2症例 ― 0×CAD-RADS 4、622.7×CAD-RADS 2</h2>
+  <p>原著はこの乖離を2症例で示している。症例1（Fig.1）は70歳女性、CACS 0でありながら中部LADに大きな非石灰化プラークで約70%狭窄、CAD-RADS 4。LM・LCx・RCAは開存し狭窄はなかった。侵襲的冠動脈造影でも有意狭窄が確認され、LADにステント留置が行われた。</p>
+  <p>症例2（Fig.2）は57歳男性、CACS 622.7（LM 0／LAD 403／LCx 207.7／RCA 12）でありながら、LAD・LCxの最大狭窄は25–50%、RCAは25%未満で、全体としてCAD-RADS 2。石灰化・混合プラークには陽性リモデリングを伴っていた。胸痛増悪のため侵襲的造影が行われたが、有意狭窄は否定された。</p>
+  <figure>
+    <img src="images/lesson45-cacs622-scoring.jpg" alt="カルシウムスコアリング画面。単純相でLADの石灰化が黄色、CXが青緑に色付けされ、スコア表はLM 0、LAD 403.0、CX 207.7、RCA 12.0、Total 622.7">
+    <figcaption>Fig.3 CACS 622.7のスコアリング画面（原著Fig.2A、57歳男性）。黄色はLAD、青緑はCXの石灰化の色付け。血管別スコアはLM 0／LAD 403／LCx 207.7／RCA 12、Total 622.7。ピンク表示の大部分は骨・肋軟骨である。<br><span class="attr">Gać et al. Diagnostics. 2024 (PMC11394150, Fig.2A) CC BY 4.0</span></figcaption>
+  </figure>
+  <figure>
+    <img src="images/lesson45-cacs622-cmpr.jpg" alt="LAD・CX・RCAのcurved MPR。石灰化・混合プラークが見えるが内腔は保たれている">
+    <figcaption>Fig.4 同症例のcurved MPR 3枝（原著Fig.2C）。陽性リモデリングを伴う石灰化・混合プラークがあるが、最大狭窄は25–50%でCAD-RADS 2。高スコアでも狭窄が軽い実例である。<br><span class="attr">Gać et al. Diagnostics. 2024 (PMC11394150, Fig.2C) CC BY 4.0</span></figcaption>
+  </figure>
+  <div class="tablewrap"><table>
+    <tr><th>項目</th><th>症例1（Fig.1）</th><th>症例2（Fig.2）</th></tr>
+    <tr><td data-label="項目">CACS</td><td data-label="症例1">0</td><td data-label="症例2">622.7（LM 0／LAD 403／LCx 207.7／RCA 12）</td></tr>
+    <tr><td data-label="項目">最大狭窄</td><td data-label="症例1">中部LAD約70%</td><td data-label="症例2">LAD・LCx 25–50%、RCA &lt;25%</td></tr>
+    <tr><td data-label="項目">CAD-RADS</td><td data-label="症例1">4</td><td data-label="症例2">2</td></tr>
+    <tr><td data-label="項目">プラーク</td><td data-label="症例1">大きな非石灰化プラーク</td><td data-label="症例2">陽性リモデリングを伴う石灰化・混合プラーク</td></tr>
+    <tr><td data-label="項目">侵襲的造影</td><td data-label="症例1">有意狭窄確認、LADステント留置</td><td data-label="症例2">有意狭窄なし</td></tr>
+  </table></div>
+
+  <h2 id="s5">5. 機序 ― 非石灰化プラークと陽性リモデリング</h2>
+  <p>プラークの育ち方は2通りある。石灰化して硬くなる道と、脂質コアを抱えたまま石灰化せずに内腔へ張り出す道である。原著によれば、CACSが低い／0で症状を呈する最も一般的な機序は、<strong class="hl">薄い線維性被膜に覆われた大きな脂質コアを持ち、CTで検出可能な石灰化を伴わないプラーク</strong>である。LDLコレステロール高値（特に190mg/dL超）が素因とされる。</p>
+  <p>逆方向の乖離も原著が説明する。カルシウムの分布は内膜下のことも深部のこともあり、深部石灰化や外膜側の石灰化は内腔に影響しないことがある。また<strong class="hl">陽性リモデリング</strong>で血管が外へ膨らめば、プラーク量が多くても内腔は保たれる。つまり乖離は測定誤差ではなく、CACSの定義そのものから生じる。原著の言葉では、CACSが与えるのは「カルシウムの量の情報であって、内腔径への影響の情報ではない」。</p>
+  <figure>
+    <img src="images/lesson45-cacs0-vr.jpg" alt="冠動脈のvolume rendering。心臓表面に冠動脈が描出されている">
+    <figcaption>Fig.5 症例1のVR（原著Fig.1B）。造影相の全体像であり、狭窄の評価はcurved MPRなど造影相の解析で行う。単純相のスコアとは役割が分かれる。<br><span class="attr">Gać et al. Diagnostics. 2024 (PMC11394150, Fig.1B) CC BY 4.0</span></figcaption>
+  </figure>
+
+  <h2 id="s6">6. 数値の裏付け ― CONFIRM登録</h2>
+  <p>「0でも狭窄はある」は症例報告の偶然ではない。CONFIRM登録は、既知の冠動脈疾患のない症状のある10,037人を対象にCACSとCCTAの両方を行った多国間データベースである。51%（5,128人）がCACS 0であり、そのうち<strong class="hl">16%に何らかの冠動脈疾患、13%に50%未満の非閉塞性病変、50%以上の狭窄が3.5%、70%以上の狭窄が1.4%</strong>に認められた（原著引用）。</p>
+  <p>読み方は二重である。集団で見れば、CACS 0は強い陰性リスク因子であり、将来イベントの予測リスクを大きく下げる（原著）。しかし症状のある個人で見れば、100人に1〜2人は70%以上の狭窄を持つ。集団の物差しを個人の安心材料に転用しないこと。これが数値の教える型である。</p>
+
+  <h2 id="s7">7. ピットフォール ― 骨の色付け、blooming、撮像条件</h2>
+  <p>第一に、<strong class="hl">スコア0で検査を終えない</strong>。症状があればCCTAで内腔と非石灰化プラークを見る。第二に、<strong class="hl">スコアリング画面のピンク表示を全部石灰化と誤読しない</strong>。骨・肋軟骨も閾値を超えて色付くため、冠動脈の走行に沿ったものだけを血管別に割り付ける作業が要る（図の見方）。Fig.1A・Fig.2Aの上半分で目立つピンクの大部分は骨格であり、冠動脈石灰化はFig.2Aの黄色（LAD）・青緑（CX）のように血管別に色分けされた小さな成分である。</p>
+  <p>第三に、<strong class="hl">高スコア＝高度狭窄と決めつけない</strong>。Fig.2のように622.7でもCAD-RADS 2のことがある。石灰化のbloomingで狭窄を過大評価しないよう短軸で内腔を確認する（一般知見）。第四に、撮像条件（管電圧・スライス厚）が標準と違うのにカットオフをそのまま当てはめない（一般知見）。</p>
+  <figure>
+    <img src="images/lesson45-cacs0-others.jpg" alt="CXとRCAのcurved MPR。いずれも開存し狭窄が見られない">
+    <figcaption>Fig.6 症例1の他枝（原著Fig.1D、CX・RCA）。いずれも開存し狭窄なし。病変は中部LADに限局しており、「スコア0＝全枝正常」ではないことが枝ごとの評価で分かる。<br><span class="attr">Gać et al. Diagnostics. 2024 (PMC11394150, Fig.1D) CC BY 4.0</span></figcaption>
+  </figure>
+
+  <h2 id="s8">8. まとめと型 ― 次回予告</h2>
+  <div class="summary"><span class="label">この講の型 ― 量と狭窄は別軸</span>
+  <ol>
+    <li>スコアを見たらまず「石灰化の量」と言い換える。内腔の情報は入っていない。</li>
+    <li>0でも症状があれば非石灰化プラークを疑い、CCTAの造影相で確認する（CONFIRM登録：CACS 0でも≥70%狭窄1.4%）。</li>
+    <li>高値でも狭窄度は別に測る。陽性リモデリングとbloomingに注意。</li>
+    <li>レポートではスコア（集団リスク）とCAD-RADS（個人の狭窄）を分けて伝える。</li>
+  </ol></div>
+  <p>保存して、「スコア0＝安全」と言いそうになったらこの2症例を思い出してください。</p>
+  <p>今夕の第46講は心筋ブリッジです。プラークがなくても胸痛を起こす血管の走行の話へ進みます。</p>
+  <h3>出典</h3>
+  <p style="font-size:15px">Gać P, Jaworski A, Parfianowicz A, Karwacki J, Wysocki A, Poręba R. Discrepancies between Coronary Artery Calcium Score and Coronary Artery Disease Severity in Computed Tomography Angiography Studies. Diagnostics. 2024;14(17):1928（PMCID: PMC11394150, Fig.1・Fig.2, Creative Commons Attribution License CC BY 4.0）</p>
+  <div class="tablewrap"><table>
+    <tr><th>事実</th><th>出典</th></tr>
+    <tr><td data-label="事実">CACS 0でも中部LAD約70%狭窄（CAD-RADS 4）、CACS 622.7でも最大25–50%（CAD-RADS 2）</td><td data-label="出典">Gać et al. 2024（PMC11394150）要旨・Fig.1・Fig.2キャプション</td></tr>
+    <tr><td data-label="事実">リスク分類0／1–100／101–400／&gt;400、被ばく約1mSv、分類境界は研究・ガイドラインで異なる</td><td data-label="出典">同 本文</td></tr>
+    <tr><td data-label="事実">CONFIRM登録: 症状のある10,037人、CACS 0は51%、その16%にCAD、≥50%狭窄3.5%、≥70%狭窄1.4%</td><td data-label="出典">同 本文</td></tr>
+    <tr><td data-label="事実">低／0 CACSで症状を呈する機序は薄い線維性被膜に覆われた大きな脂質コアで石灰化を伴わないプラーク。LDL-C 190mg/dL超が素因</td><td data-label="出典">同 本文</td></tr>
+    <tr><td data-label="事実">高スコアでも狭窄が軽い理由（深部・外膜側石灰化、陽性リモデリング）、CACSは量の情報で内腔径への影響ではない</td><td data-label="出典">同 本文</td></tr>
+    <tr><td data-label="事実">スコアは集団リスク評価、個人の狭窄重症度はCCTA造影相で評価</td><td data-label="出典">同 要旨・結論</td></tr>
+    <tr><td data-label="事実">スコアリング画面の閾値表示130HU、血管別スコア（Fig.1 Total 0.0／Fig.2 Total 622.7）</td><td data-label="出典">同 Fig.1A・Fig.2A画面表示（目視確認）</td></tr>
+    <tr><td data-label="事実">分類境界の別流派（0／1–99／100–399／≥400）</td><td data-label="出典">Williams et al. 2019（PMC6342893）本文</td></tr>
+    <tr><td data-label="事実">Agatston算出法の詳細（密度係数1–4、面積×係数）、標準撮像条件、blooming注意</td><td data-label="出典">一般知見（原著本文に記載なし）</td></tr>
+    <tr><td data-label="事実">論文はCC BY 4.0（NC・NDなし）。courtesy／reproducedの第三者転載表示なし</td><td data-label="出典">PMC11394150本文（2026-12-26再確認）</td></tr>
+    <tr><td data-label="事実">症例</td><td data-label="出典">架空（連載ルール。図版は論文症例であり架空症例の画像ではない）</td></tr>
+  </table></div>
+  <div class="disclaimer">本稿は医療従事者を対象とした教育目的の解説であり、個別の症例に対する診断・治療の助言を行うものではありません。実際の診療判断は、各施設のプロトコルと担当医の判断に基づいてください。</div>
+  <div class="nav"><a href="index.html">講義一覧へ</a></div>
+</main>
+<footer class="site">画像診断テキスト @RadManJP ― 診療放射線技師がプロフェッショナルになるための連載教科書</footer>
+</body>
+</html>
